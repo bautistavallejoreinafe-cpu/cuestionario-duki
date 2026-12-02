@@ -1,2 +1,0 @@
-# cuestionario-duki
-cuestionario
